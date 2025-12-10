@@ -1,0 +1,6 @@
+@OktaScim_HostAddress = http://localhost:5121
+
+GET {{OktaScim_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
